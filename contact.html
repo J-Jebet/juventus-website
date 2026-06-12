@@ -1,0 +1,87 @@
+<!doctype html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contact Juventus</title>
+
+    <link href="css/styles.css" rel="stylesheet">
+</head>
+
+<body class="inner-page">
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="players.html">Players</a>
+        <a href="fixtures.html">Fixtures</a>
+        <a href="news.html">News</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="active">Contact</a>
+    </nav>
+
+    <!-- CONTACT BANNER (Optional) -->
+    <section class="contact-banner">
+        <img src="images/contact.jpg" alt="Contact Juventus">
+    </section>
+
+    <!-- HEADER -->
+    <section class="contact-header">
+        <h1>CONTACT US</h1>
+        <p>Get in touch with Juventus Fan Hub</p>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-container">
+
+        <!-- FORM -->
+        <div class="contact-form">
+            <h2>Send Message</h2>
+
+            <form id="contactForm">
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <textarea placeholder="Your Message" rows="6" required></textarea>
+
+                <button type="submit">Send Message</button>
+
+                <p id="successMessage"></p>
+            </form>
+        </div>
+
+        <!-- INFO -->
+        <div class="contact-info">
+            <h2>Club Info</h2>
+
+            <p><strong>Address:</strong> Turin, Italy</p>
+            <p><strong>Email:</strong> info@juventusfanhub.com</p>
+            <p><strong>Phone:</strong> +39 000 000 000</p>
+            <p><strong>Stadium:</strong> Allianz Stadium</p>
+
+            <div class="socials">
+                <p><strong>Follow Us</strong></p>
+                <span>Instagram | Twitter | Facebook</span>
+            </div>
+        </div>
+
+    </section>
+
+    <script>
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+            event.preventDefault();
+
+            document.getElementById("successMessage").textContent =
+                "✓ Email sent successfully!";
+
+            this.reset();
+        });
+    </script>
+<footer class="footer">
+    <p>&copy; 2026 Juventus Fan Hub. All Rights Reserved.</p>
+</footer>
+</body>
+</html>
